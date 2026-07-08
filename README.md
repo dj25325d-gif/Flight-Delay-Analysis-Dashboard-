@@ -93,6 +93,18 @@ forecasting, maps and airline performance insights.
 
 ------------------------------------------------------------------------
 
+<p align="center">
+
+# 📥 Download Full Power BI Project
+
+<a href="https://drive.google.com/drive/folders/1VFJyQYKwpEBn2lLzwztK3iaJR0udP-8P?usp=sharing">
+
+<img src="https://img.shields.io/badge/Download-Power_BI_Project-blue?style=for-the-badge&logo=google-drive"/>
+
+</a>
+
+</p>
+
 # 🔄 Project Workflow
 
 ``` text

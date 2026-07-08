@@ -166,7 +166,7 @@ Flight-Delay-Dashboard/
 
 ## Airline Performance
 
-![Airline Performance](Screenshots/Airline_Performance.png)
+![Airline Performance](Screenshots/Airline_performance.png)
 
 ## Maps
 
